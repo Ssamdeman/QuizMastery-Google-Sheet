@@ -6,7 +6,6 @@ import { reasonedRetryDelay } from "@/ai/flows/reasoned-retry-delay";
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { CheckCircle2, XCircle, Loader2, RotateCcw } from "lucide-react";
-import { Progress } from "@/components/ui/progress";
 import { cn } from "@/lib/utils";
 
 type OptionStatus = "default" | "selected" | "correct" | "incorrect" | "disabled";
@@ -148,7 +147,6 @@ export default function Quiz() {
   }
 
   const currentQuestion = questions[currentQuestionIndex];
-  const progress = ((currentQuestionIndex) / questions.length) * 100;
 
   const getOptionClass = (index: number) => {
     const status = optionStatuses[index];
@@ -178,7 +176,6 @@ export default function Quiz() {
   return (
     <Card className={cn("w-full max-w-2xl shadow-2xl transition-opacity duration-300", isFading && "opacity-0")}>
       <CardHeader>
-        <Progress value={progress} className="w-full mb-6" />
         <p className="text-xl font-semibold text-center pt-6 font-headline">
           {currentQuestion.question}
         </p>
