@@ -178,13 +178,7 @@ export default function Quiz() {
   return (
     <Card className={cn("w-full max-w-2xl shadow-2xl transition-opacity duration-300", isFading && "opacity-0")}>
       <CardHeader>
-        <div className="flex justify-between items-center mb-2">
-          <CardTitle className="font-headline text-2xl text-primary">QuizMastery</CardTitle>
-          <p className="text-sm text-muted-foreground font-medium">
-            Question {currentQuestionIndex + 1} of {questions.length}
-          </p>
-        </div>
-        <Progress value={progress} className="w-full" />
+        <Progress value={progress} className="w-full mb-6" />
         <p className="text-xl font-semibold text-center pt-6 font-headline">
           {currentQuestion.question}
         </p>
