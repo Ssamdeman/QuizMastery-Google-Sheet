@@ -43,3 +43,6 @@ next-env.d.ts
 # firebase
 firebase-debug.log
 firestore-debug.log
+
+#JsonKey
+gen-lang-client-0846940806-4b99fac0f2f4.json    
